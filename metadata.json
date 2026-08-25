@@ -1,0 +1,6 @@
+{
+  "name": "Campus Copilot",
+  "description": "AI-powered college management and student assistance platform for official college queries, smart multimodal complaint routing, voice assistance, events, and admin insights.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
